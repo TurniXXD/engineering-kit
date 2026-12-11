@@ -179,3 +179,21 @@ Covers installation, repeated installation, dry runs, conflicts, backups, the Cl
 ## Attribution
 
 Workflow concepts for `/do-todo`, `git-activity`, `/log-session`, `DEPLOY.md`, and the snapshot utility are adapted from [chemix/architect](https://github.com/chemix/architect) under the MIT License. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Shared Claude skills
+
+`skills/claude/` contains the Claude skill library migrated from dotfiles-macos,
+including each skill's scripts, references and other support files. It is separate
+from the six toolkit workflow skills installed by `bin/agents-md`.
+
+Mac Home Manager links this library from its local engineering-kit checkout. The
+agent VM uses agents-infra's hourly updater to fetch public `main`, retain immutable
+revisions and link `~/.claude/skills/<name>` as its unprivileged agent user. Publish
+reviewed changes on `main` for distribution; local branches are not uploaded or
+merged automatically. Existing sessions should be reopened after updates.
+
+Only skills belong in this public library. Claude instructions, personal context,
+settings, agents, commands and hooks live in **private** agents-infra under
+`config/claude/user/`. OAuth sessions, MCP tokens and plugin caches stay outside Git.
+Some skills require separate tools or Python dependencies; synchronizing their
+source does not install these dependencies or authenticate external services.
