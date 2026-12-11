@@ -6,7 +6,7 @@ Treat `boilerplate` as templates, not a folder to copy wholesale.
 
 ## New projects
 
-- Create a local `AGENTS.md` that links to [the central template](https://github.com/TurniXXD/agents-md/blob/main/AGENTS.md) and contains only local additions or overrides.
+- Create a local `AGENTS.md` that links to [the central template](https://github.com/TurniXXD/engineering-kit/blob/main/AGENTS.md) and contains only local additions or overrides.
 - Add `.gitignore` from `boilerplate/.gitignore`, copying only sections for stacks the project uses.
 - Omit Python, Rust, Go, backend, Docker, and infrastructure rules when those stacks are absent.
 

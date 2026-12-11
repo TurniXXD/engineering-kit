@@ -3,7 +3,7 @@ description: Deploy strictly through the project's DEPLOY.md runbook with verifi
 argument-hint: "<environment>"
 ---
 
-Load and follow the `deployment` skill. If your runtime cannot load skills by name, read `skills/deployment/SKILL.md` in the agents-md toolkit.
+Load and follow the `deployment` skill. If your runtime cannot load skills by name, read `skills/deployment/SKILL.md` in the engineering-kit toolkit.
 
 Target environment: $ARGUMENTS
 

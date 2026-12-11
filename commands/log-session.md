@@ -3,7 +3,7 @@ description: Inspect the working tree and propose safe, logically grouped commit
 argument-hint: "[optional focus or 'authorized' to commit without a second confirmation]"
 ---
 
-Load and follow the `git-activity` skill. If your runtime cannot load skills by name, read `skills/git-activity/SKILL.md` in the agents-md toolkit.
+Load and follow the `git-activity` skill. If your runtime cannot load skills by name, read `skills/git-activity/SKILL.md` in the engineering-kit toolkit.
 
 Extra input: $ARGUMENTS
 

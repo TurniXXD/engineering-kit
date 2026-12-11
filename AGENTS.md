@@ -1,6 +1,6 @@
 # Central project template
 
-This repository is the shared starting point for generated projects. Each new project keeps a small local `AGENTS.md` that links to [this central template](https://github.com/TurniXXD/agents-md/blob/main/AGENTS.md) and contains only project-specific additions or overrides.
+This repository is the shared starting point for generated projects. Each new project keeps a small local `AGENTS.md` that links to [this central template](https://github.com/TurniXXD/engineering-kit/blob/main/AGENTS.md) and contains only project-specific additions or overrides.
 
 ## Default contract
 
@@ -36,7 +36,7 @@ Load a skill only when its trigger applies. Small fixes need none of them.
 - Assessing an unfamiliar or inherited repository: `skills/repository-audit`.
 - Releasing: `skills/deployment`, only on explicit request and only through the project's `DEPLOY.md`.
 
-Do not preload every reference. Open only the documents relevant to the requested behavior. When another repository references this template, resolve these paths under `https://github.com/TurniXXD/agents-md/blob/main/`.
+Do not preload every reference. Open only the documents relevant to the requested behavior. When another repository references this template, resolve these paths under `https://github.com/TurniXXD/engineering-kit/blob/main/`.
 
 ## Durable boundaries
 

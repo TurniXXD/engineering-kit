@@ -3,7 +3,7 @@ description: Review the current changes, a branch, or a pull request for verifie
 argument-hint: "[base ref, branch, commit, or PR; default uncommitted changes]"
 ---
 
-Load and follow the `code-review` skill. If your runtime cannot load skills by name, read `skills/code-review/SKILL.md` in the agents-md toolkit.
+Load and follow the `code-review` skill. If your runtime cannot load skills by name, read `skills/code-review/SKILL.md` in the engineering-kit toolkit.
 
 Review target: $ARGUMENTS (uncommitted changes against `HEAD` when empty).
 
