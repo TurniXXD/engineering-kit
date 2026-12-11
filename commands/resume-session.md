@@ -3,7 +3,7 @@ description: Resume previous work from HANDOFF.md, TODO.md, and git history afte
 argument-hint: "[path to handoff, default HANDOFF.md]"
 ---
 
-Load and follow the `session-handoff` skill, section "Resume from a handoff". If your runtime cannot load skills by name, read `skills/session-handoff/SKILL.md` in the agents-md toolkit.
+Load and follow the `session-handoff` skill, section "Resume from a handoff". If your runtime cannot load skills by name, read `skills/session-handoff/SKILL.md` in the engineering-kit toolkit.
 
 Handoff: $ARGUMENTS (use `HANDOFF.md` when empty; if none exists, reconstruct state from `TODO.md` and `git log`).
 

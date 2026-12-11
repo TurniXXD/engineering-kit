@@ -3,7 +3,7 @@ description: Create or update a repository-grounded PLAN.md for a substantial ch
 argument-hint: "[goal or path to PLAN.md]"
 ---
 
-Load and follow the `planning` skill. If your runtime cannot load skills by name, read `skills/planning/SKILL.md` in the agents-md toolkit.
+Load and follow the `planning` skill. If your runtime cannot load skills by name, read `skills/planning/SKILL.md` in the engineering-kit toolkit.
 
 Create or update the plan for: $ARGUMENTS
 

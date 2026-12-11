@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# agents-md: install and maintain the agents-md toolkit for Claude Code,
+# agents-md: install and maintain the engineering-kit toolkit for Claude Code,
 # Codex, and Pi, plus read-only workflow helpers. See README.md.
 
 set -u

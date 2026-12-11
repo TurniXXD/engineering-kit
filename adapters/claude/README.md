@@ -38,7 +38,7 @@ It is never installed automatically. To enable it, add this to `~/.claude/settin
 ```json
 "statusLine": {
   "type": "command",
-  "command": "/absolute/path/to/agents-md/adapters/claude/statusline/statusline.sh",
+  "command": "/absolute/path/to/engineering-kit/adapters/claude/statusline/statusline.sh",
   "refreshInterval": 10
 }
 ```

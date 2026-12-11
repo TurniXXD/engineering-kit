@@ -1,4 +1,4 @@
-# agents-md
+# engineering-kit
 
 Shared development rules, workflow skills, templates, and boilerplate for projects built with coding agents. It works with Claude Code, Codex, and the pi coding agent, and the Markdown stays readable without any of them.
 
@@ -46,23 +46,23 @@ Shared across runtimes: every `SKILL.md`, every template, command bodies (only `
 Requirements: bash (3.2 or newer), git, and standard POSIX tools on macOS or Linux. Copy mode also needs `shasum` or `sha256sum`. The status line needs `jq`.
 
 ```bash
-git clone https://github.com/TurniXXD/agents-md.git ~/agents-md
+git clone https://github.com/TurniXXD/engineering-kit.git ~/engineering-kit
 ```
 
 Preview, then install globally for all runtimes as symlinks:
 
 ```bash
-~/agents-md/bin/agents-md install --dry-run
+~/engineering-kit/bin/agents-md install --dry-run
 ```
 
 ```bash
-~/agents-md/bin/agents-md install
+~/engineering-kit/bin/agents-md install
 ```
 
 Optionally put the CLI on `PATH`:
 
 ```bash
-ln -s ~/agents-md/bin/agents-md ~/.local/bin/agents-md
+ln -s ~/engineering-kit/bin/agents-md ~/.local/bin/agents-md
 ```
 
 Common variants:
@@ -138,7 +138,7 @@ A local `AGENTS.md`:
 ```markdown
 # my-app
 
-Follows the [central template](https://github.com/TurniXXD/agents-md/blob/main/AGENTS.md).
+Follows the [central template](https://github.com/TurniXXD/engineering-kit/blob/main/AGENTS.md).
 
 ## Local overrides
 

@@ -3,7 +3,7 @@ description: Convert an approved PLAN.md into an actionable TODO.md, merging wit
 argument-hint: "[path to plan, default PLAN.md]"
 ---
 
-Load and follow the `planning` skill, section "Decompose into TODO.md", and its `references/todo-format.md`. If your runtime cannot load skills by name, read `skills/planning/SKILL.md` in the agents-md toolkit.
+Load and follow the `planning` skill, section "Decompose into TODO.md", and its `references/todo-format.md`. If your runtime cannot load skills by name, read `skills/planning/SKILL.md` in the engineering-kit toolkit.
 
 Source plan: $ARGUMENTS (use `PLAN.md` when empty).
 
