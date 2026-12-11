@@ -142,7 +142,7 @@ MANIFEST="$STATE_DIR/manifest.tsv"
 validate_only() {
   local name
   for name in $ONLY; do
-    [ -d "$TOOLKIT_ROOT/skills/$name" ] || [ -f "$TOOLKIT_ROOT/commands/$name.md" ] ||
+    [ -f "$TOOLKIT_ROOT/skills/$name/SKILL.md" ] || [ -f "$TOOLKIT_ROOT/commands/$name.md" ] ||
       usage_error "unknown skill or command '$name' (see 'agents-md list')"
   done
 }

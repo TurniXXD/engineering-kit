@@ -32,6 +32,12 @@ done
 # Skills: frontmatter name matches directory, portable name, bounded description.
 for d in "$ROOT"/skills/*/; do
   name=$(basename "$d")
+  # This is a shared upstream library, not a workflow skill installed by agents-md.
+  if [ "$name" = claude ]; then
+    [ -f "$d/app-bootstrap/SKILL.md" ] || fail "shared Claude library has no bootstrap skill"
+    [ -z "$(find "$d" -type l -print -quit)" ] || fail "shared Claude library must not contain symlinks"
+    continue
+  fi
   skill="$d/SKILL.md"
   [ -f "$skill" ] || { fail "skills/$name has no SKILL.md"; continue; }
   [ "$(head -n 1 "$skill")" = "---" ] || fail "skills/$name: frontmatter must start on line 1"
