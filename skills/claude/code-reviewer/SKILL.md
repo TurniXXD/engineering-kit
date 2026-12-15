@@ -120,6 +120,7 @@ Rules for the report:
 
 ## 8. After the report
 
+- **Second time, fix the cause.** When a confirmed finding repeats a kind of mistake that was made before (check `git log`, earlier review comments and this session; do not assume), add one line after the findings: the recurring mistake, where it happened before, and the smallest lasting prevention. Prefer a test, lint rule or hook when it can be detected mechanically; otherwise propose one sentence for the project's `AGENTS.md` or `CLAUDE.md`. If a rule already exists, propose enforcing or rewording it, not repeating it. Write it only when the user agrees.
 - Do not edit files, push, or post comments on GitHub unless the user asked for that. If they ask you to fix the findings, fix only those, then re-run the relevant tests.
 - If asked to post the review on a PR, post it as one review: the verdict as the body and one inline comment per finding (`gh api repos/{owner}/{repo}/pulls/{n}/reviews` with `event`, `body` and `comments[]` of `{path, line, side, body}`, or the GitHub MCP pending-review tools).
 - If the author disputes a finding, re-check it against the code. Withdraw it if they are right; if not, show the scenario again with the evidence.

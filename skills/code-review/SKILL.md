@@ -46,4 +46,8 @@ Severities: `critical` (exploitable, data loss, outage), `high` (wrong behavior 
 
 End with what was not reviewed and which checks were run. If nothing survived verification, say so plainly.
 
+## Repeated mistakes
+
+When a verified finding is the same kind of mistake as an earlier one (check `git log`, earlier review comments, and the current session; do not assume), add one line under the report: the recurring mistake, where it happened before, and the smallest lasting prevention. Prefer a test, lint rule, or hook when the mistake can be detected mechanically; otherwise propose one sentence for the project's `AGENTS.md` or `CLAUDE.md`. If a rule already exists, propose enforcing or rewording it, not repeating it. Write the change only when the user agrees.
+
 Do not modify the reviewed code unless the user asks. When asked to apply fixes, fix one finding at a time and rerun the relevant check.
