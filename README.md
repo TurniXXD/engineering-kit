@@ -12,6 +12,7 @@ Shared development rules, workflow skills, templates, and boilerplate for projec
 | Templates | `templates/` | `PLAN.md`, `TODO.md`, `HANDOFF.md`, `DEPLOY.md` |
 | CLI | `bin/agents-md` | Install, update, status, uninstall, repository snapshot, TODO lint |
 | Adapters | `adapters/` | Runtime-specific notes and the optional Claude Code status line |
+| Evals | [evals/](evals/README.md) | Manual regression tests for skill routing and agent rules |
 | Boilerplate | `boilerplate/` | Project configuration templates (unchanged by the toolkit) |
 
 `skills/` and `templates/` are the single source of truth. Skill folders reference templates through relative symlinks, and runtimes receive links or copies of those folders. Nothing is maintained twice.
@@ -152,6 +153,7 @@ Follows the [central template](https://github.com/TurniXXD/engineering-kit/blob/
 3. Put long reference material in `skills/<name>/references/` and link templates with relative symlinks into `templates/`.
 4. Add a command in `commands/<name>.md` only when a user-triggered entry point is useful. It starts with `Load and follow the \`<skill>\` skill.`
 5. Route to it from `AGENTS.md` with one line, then run `tests/run.sh`.
+6. If the trigger matters, add a case to `evals/cases.json` and run it.
 
 ## Adding a runtime adapter
 
@@ -174,7 +176,7 @@ Follows the [central template](https://github.com/TurniXXD/engineering-kit/blob/
 tests/run.sh
 ```
 
-Covers installation, repeated installation, dry runs, conflicts, backups, the Claude skill-command shadow check, copy-mode drift, update pruning, uninstallation that preserves user files, usage errors, missing git, snapshot JSON, TODO lint, status line output, and documentation links and metadata. ShellCheck runs when installed. CI runs the suite on Ubuntu and macOS.
+Covers installation, repeated installation, dry runs, conflicts, backups, the Claude skill-command shadow check, copy-mode drift, update pruning, uninstallation that preserves user files, usage errors, missing git, snapshot JSON, TODO lint, status line output, the eval runner against a stub, and documentation links and metadata. ShellCheck runs when installed. CI runs the suite on Ubuntu and macOS.
 
 ## Attribution
 
