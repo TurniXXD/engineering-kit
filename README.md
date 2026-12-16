@@ -194,8 +194,14 @@ revisions and link `~/.claude/skills/<name>` as its unprivileged agent user. Pub
 reviewed changes on `main` for distribution; local branches are not uploaded or
 merged automatically. Existing sessions should be reopened after updates.
 
-Only skills belong in this public library. Claude instructions, personal context,
-settings, agents, commands and hooks live in **private** agents-infra under
-`config/claude/user/`. OAuth sessions, MCP tokens and plugin caches stay outside Git.
+`commands/claude/` holds generic Claude Code commands copied from
+[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)
+under the MIT License. They use Claude-only frontmatter and inline shell, so
+`bin/agents-md` does not install them for other runtimes. Mac Home Manager links each
+one to `~/.claude/commands/<name>.md`; the agent VM updater links skills only.
+
+Only generic skills and commands belong in this public library. Claude instructions,
+personal context, settings, agents, hooks and personal commands live in **private**
+agents-infra under `config/claude/user/`. OAuth sessions, MCP tokens and plugin caches stay outside Git.
 Some skills require separate tools or Python dependencies; synchronizing their
 source does not install these dependencies or authenticate external services.
